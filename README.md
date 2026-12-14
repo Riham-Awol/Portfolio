@@ -136,3 +136,11 @@ npm run start
 Zero-config on **Vercel** — just import the repo (remember to set up the
 database and `ADMIN_PASSWORD` per above so `/admin` works, and `RESEND_API_KEY`
 if you also want email copies).
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)

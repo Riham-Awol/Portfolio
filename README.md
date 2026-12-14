@@ -1,5 +1,18 @@
-# Riham Awol — Personal Portfolio
+<div align="center">
 
+# Riham Awol — Developer Portfolio
+
+**Personal full-stack developer portfolio with project case studies, resume, contact inbox and live chat.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+🔗 **Live:** [portfolio-psi-five-pybfliaesh.vercel.app](https://portfolio-psi-five-pybfliaesh.vercel.app)
+
+</div>
+
+---
 A modern personal portfolio built with **Next.js** (App Router), **TypeScript**,
 and **Tailwind CSS v4**, animated with **Framer Motion**. Cherry red / dark
 navy palette, with a real, dedicated route for every page and project.
